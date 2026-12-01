@@ -16,9 +16,9 @@ class Systemslab < Formula
   license   :cannot_represent
 
   bottle do
-    root_url "https://github.com/iopsystems/homebrew-iop/releases/download/systemslab-169.0.0"
-    sha256 cellar: :any, arm64_sequoia: "2c6ece3f9fa63dbe2dce9ffa4b5a9f921fc4e656ae968b62ed167386802f9309"
-    sha256 cellar: :any, x86_64_linux:  "93fd1acfeb0896b8cf6694c4ebcb4b10b0210b1babe2c3c73a2a0258028aa0c5"
+    root_url "https://github.com/iopsystems/homebrew-iop/releases/download/systemslab-170.0.0"
+    sha256 cellar: :any, arm64_sequoia: "69e9dc807ca8ab77d6dca146b1bce2b507563eb2115581c8db04f341a175b96a"
+    sha256 cellar: :any, x86_64_linux:  "2e9421dc2eec39f451a13debd42f87ba41fc895505c5e78e9b7678d2b8c50f5d"
   end
 
   depends_on "go" => :build

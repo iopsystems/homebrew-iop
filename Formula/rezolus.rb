@@ -3,8 +3,8 @@
 class Rezolus < Formula
   desc "High-resolution systems telemetry, including multiple recorders and a viewer"
   homepage "https://rezolus.com"
-  url "https://github.com/iopsystems/rezolus/archive/refs/tags/v5.33.0.tar.gz"
-  sha256 "4aaac43ba157d9b0799c13fea0c47f41cc3ed35f81d823c413c9c76fba0df467"
+  url "https://github.com/iopsystems/rezolus/archive/refs/tags/v5.33.1.tar.gz"
+  sha256 "b507a54079a888c958ac8fdc15f4601deba6bd393059bb3bc0ff8b88f02d256e"
   license any_of: ["Apache-2.0", "MIT"]
 
   bottle do

@@ -8,8 +8,8 @@ class Rezolus < Formula
   license any_of: ["Apache-2.0", "MIT"]
 
   bottle do
-    root_url "https://github.com/iopsystems/homebrew-iop/releases/download/rezolus-5.33.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "93d3e25745572182b6a9fcdcc2ea98c6d67493bfcecb2e64e09635c52961488f"
+    root_url "https://github.com/iopsystems/homebrew-iop/releases/download/rezolus-5.33.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "fcadc97296cee60d6f4d56e2a8dee1426304ab2f3539d824bf68604ef4cca410"
   end
 
   depends_on "llvm" => :build

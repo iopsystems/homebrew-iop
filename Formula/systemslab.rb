@@ -11,8 +11,8 @@ class Systemslab < Formula
   homepage  "https://iop.systems"
   url       "https://github.com/iopsystems/systemslab.git",
     using:    SystemsLabDownloadStrategy,
-    tag:      "v170.0.0",
-    revision: "42855dfcbc92e7f9e9195e3e8e6290e948704fbc"
+    tag:      "v171.0.0",
+    revision: "8da7b4ede9abfe77a5c0cc4f6bf7344cfb8ba537"
   license   :cannot_represent
 
   bottle do
